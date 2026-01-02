@@ -1,0 +1,32 @@
+# 依赖包
+node_modules/
+package-lock.json
+
+# 环境变量（包含敏感信息）
+.env
+
+# 日志文件
+logs/
+*.log
+npm-debug.log*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 构建产物
+dist/
+build/
+*.min.js
+*.min.css
+
+# 临时文件
+*.tmp
+.cache/
